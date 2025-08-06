@@ -1,1 +1,116 @@
+/* Global styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f8f9fb;
+  color: #333;
+}
+
+.App {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  gap: 20px;
+  background: #007bff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Posts */
+.posts-list article {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.posts-list h3 {
+  margin-top: 0;
+}
+
+/* Buttons */
+button, .button {
+  background: #007bff;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+  display: inline-block;
+  text-decoration: none;
+}
+
+button:hover, .button:hover {
+  background: #0056b3;
+}
+
+/* Forms */
+input, select, textarea {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+/* Reactions */
+button.reaction {
+  background: #e4e4e4;
+  color: #333;
+  border: none;
+  margin: 5px 3px 0 0;
+  padding: 5px 8px;
+  border-radius: 4px;
+}
+
+button.reaction:hover {
+  background: #d0d0d0;
+}
+
+/* Users List */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 10px;
+  background: #fff;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid #ddd;
+}
+
+li:hover {
+  background: #f0f0f0;
+}
+
+/* Notifications */
+.notificationsList {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
 
